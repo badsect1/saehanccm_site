@@ -2,8 +2,10 @@ name: Daily Auto SEO & GEO Post to Saehanccm
 
 on:
   schedule:
-    # 매일 한국 시간 오전 8시 30분 (UTC 23:30) 자동 실행
-    - cron: '30 23 * * *'
+    # 하루 3회 분산 실행 (한국 시간 08:58 / 14:58 / 20:58)
+    - cron: '58 23 * * *'
+    - cron: '58 5 * * *'
+    - cron: '58 11 * * *'
   workflow_dispatch: # GitHub 웹 콘솔에서 수동으로 'Run workflow' 클릭 실행 가능
 
 jobs:
